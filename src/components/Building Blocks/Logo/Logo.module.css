@@ -1,0 +1,8 @@
+.logo .logoName{
+    color: var(--primary-color);
+    font-size: 4rem;
+    font-weight: 600;
+    user-select: none;
+    cursor: pointer;
+    text-decoration: none;
+}
